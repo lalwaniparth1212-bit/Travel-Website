@@ -1,0 +1,51 @@
+<link rel="stylesheet" href="styles.css">
+<main class="contact-page container">
+    <h2>Get In Touch</h2>
+    <section class="contact-layout">
+        <div class="contact-form-area">
+            <h3>Send Us a Message</h3>
+            <form action="#" method="POST" class="contact-form">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="gender">Gender:</label>
+                <select id="gender" name="gender" required>
+                    <option value="" disabled selected>Select Gender</option>
+                    <option value="male">Male</option>
+                    <option value="female">Female</option>
+                    <option value="other">Other</option>
+                </select>
+
+                <label for="country">Country Selection:</label>
+                <input type="text" id="country" name="country" list="countries" required>
+                <datalist id="countries">
+                    <option value="United States">
+                    <option value="Canada">
+                    <option value="United Kingdom">
+                </datalist>
+
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+
+                <button type="submit" class="cta-button">Submit Inquiry</button>
+            </form>
+        </div>
+
+        <div class="contact-details-area">
+            <h3>Our Professional Details</h3>
+            <p><span class="icon-email">✉️</span> **Email:** lalwaniparth1212@gmail.com</p>
+            <p><span class="icon-phone">📞</span> **Phone:** +91 8469348634</p>
+            
+            <div class="social-icons">
+                <a href="https://www.instagram.com" target="_blank"><span class="social-icon">📷</span></a>
+                <a href="https://www.facebook.com" target="_blank"><span class="social-icon">📘</span></a>
+                <a href="https://www.linkedin.com" target="_blank"><span class="social-icon">🔗</span></a>
+                <a href="https://www.twitter.com" target="_blank"><span class="social-icon">🐦</span></a>
+            </div>
+            <p>Follow us on social media for travel inspiration!</p>
+        </div>
+    </section>
+</main>
